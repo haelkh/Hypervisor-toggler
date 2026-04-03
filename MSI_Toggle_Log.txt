@@ -1,0 +1,8 @@
+[2026-04-01 12:55:03] === WORK MODE APPLIED === 
+[2026-04-01 12:55:04] BCD: hypervisorlaunchtype=auto 
+[2026-04-01 12:55:04] BCD: nointegritychecks=off 
+[2026-04-01 12:55:04] BCD: testsigning=off 
+[2026-04-01 12:55:05] BCD: loadoptions cleared 
+[2026-04-01 12:55:05] REG: VBS enabled 
+[2026-04-01 12:55:05] REG: HVCI enabled 
+[2026-04-01 12:55:39] FEATURES: Hyper-V + VMP + WHP enabled 
